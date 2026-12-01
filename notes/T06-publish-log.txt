@@ -1,0 +1,64 @@
+**********************
+PowerShell transcript start
+Start time: 20261125155236
+Username: EXPLOIT3VIL\leemc
+RunAs User: EXPLOIT3VIL\leemc
+Configuration Name: 
+Machine: EXPLOIT3VIL (Microsoft Windows NT 10.0.26320.0)
+Host Application: C:\Program Files\PowerShell\7\pwsh.dll
+Process ID: 2872
+PSVersion: 7.6.10
+PSEdition: Core
+GitCommitId: 7.6.10
+OS: Microsoft Windows 10.0.26320
+Platform: Win32NT
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1, 6.0, 7.0
+PSRemotingProtocolVersion: 2.4
+SerializationVersion: 1.1.0.1
+WSManStackVersion: 3.0
+**********************
+Transcript started, output file is .\..\notes\T06-publish-log.txt
+PS C:\Users\leemc\OneDrive\Desktop\azure-landing-zone\webmonitor-function> func azure functionapp publish func-webmonitor-8382
+Getting site publishing info...
+[2026-11-25T21:53:28.858Z] Starting the function app deployment...
+[2026-11-25T21:53:28.861Z] Creating archive for current directory...
+Uploading 7.91 KB [###############################################################################]
+Deployment in progress, please wait...
+Starting deployment pipeline.
+[Kudu-SourcePackageUriDownloadStep] Skipping download. Zip package is present at /tmp/zipdeploy/735ae3
+2c-bad3-46bc-a55e-0a0e6be17633.zip
+[Kudu-ValidationStep] starting.
+[Kudu-ValidationStep] completed.
+[Kudu-ExtractZipStep] starting.
+[Kudu-ExtractZipStep] completed.
+[Kudu-ContentValidationStep] starting.
+[Kudu-ContentValidationStep] completed.
+[Kudu-PreBuildValidationStep] Skipping pre-build validation (remotebuild = false).
+[Kudu-OryxBuildStep] Skipping oryx build (remotebuild = false).
+[Kudu-PostBuildValidationStep] starting.
+[Kudu-PostBuildValidationStep] completed.
+[Kudu-PackageZipStep] starting.
+[Kudu-PackageZipStep] completed.
+[Kudu-UploadPackageStep] starting.
+[Kudu-UploadPackageStep] completed. Uploaded package to storage successfully.
+Pipeline completed for FDM deployment. FDM timeout monitoring was started during upload.
+[FDM] 11/25/2026 21:53:33: [735ae32c-bad3-46bc-a55e-0a0e6be17633] listFunctions response: [{"name":"Ch
+eckWebsite","language":"powershell","bindings":[{"type":"timerTrigger","direction":"in"}]}]
+[Kudu-CleanUpStep] starting.
+[Kudu-CleanUpStep] completed.
+Checking the app health...Host status endpoint: https://func-webmonitor-8382.azurewebsites.net/admin/h
+ost/status
+. done
+Host status: {"id":"d310aba3e5a74652bbdb73dca71a2404","state":"Running","version":"4.1055.300.26527","
+versionDetails":"4.1055.300+d184978bb5a7079978ef7b648c5744c7ef8e3971","platformVersion":"26.11.179.8",
+"instanceId":"0--68f10aff-6ce0-4649-8efe-e3b5a6c90994","computerName":"","processUptime":878214,"funct
+ionAppContentEditingState":"NotAllowed","extensionBundle":{"id":"Microsoft.Azure.Functions.ExtensionBu
+ndle","version":"4.41.2"}}
+[2026-11-25T21:54:39.291Z] The deployment was successful!
+Functions in func-webmonitor-8382:
+    CheckWebsite - [timerTrigger]
+PS C:\Users\leemc\OneDrive\Desktop\azure-landing-zone\webmonitor-function> Stop-Transcript
+**********************
+PowerShell transcript end
+End time: 20261125155507
+**********************
